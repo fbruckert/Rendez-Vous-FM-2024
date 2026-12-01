@@ -9,4 +9,5 @@ INSTALLATION
 - Mettre le dossier Site Web Rendez_vousFM dans le dossier du Serveur Web Local de l'Ordinateur. Le chemin du serveur pourra être choisi dans l'application MAMP par exemple.
 
 
+
  NOTE IMPORTANTE ++++++ : pour le fonctionnement du site en API, le serveur Web doit être le même serveur que celui de FileMaker Serveur, avec activation d'un Certificat SSL valide.
